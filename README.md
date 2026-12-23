@@ -68,7 +68,7 @@ Measured on 31 held-out offline driving scenarios:
 
 In a blinded comparison with 20 participants and 600 judgments, places ordered by similarity were chosen as the better preference match 266 times, against 128 for the ranking score and 206 ties. Participants judged the score's choices to fit the situation more often. Overall suitability showed no clear difference. Adding similarity to the score is the next step.
 
-The median offline selection took 33.5 ms on a laptop, excluding the first model load. An earlier prototype scored 82.5 on the System Usability Scale with 20 university students.
+The median offline selection took 33.5 ms on a laptop, excluding the first model load. SmartTrip averaged 83.45 on the System Usability Scale with 50 users. An earlier prototype scored 82.5 with 20 university students.
 
 ## Papers and recognition
 
