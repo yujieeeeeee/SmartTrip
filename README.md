@@ -75,7 +75,7 @@ The median offline selection took 33.5 ms on a laptop, excluding the first model
 - Y.-J. Huang, T.-H. Chang, E.-X. Jian, and S. J. H. Yang, "A Constraint-Aware Framework for Real-Time Travel Itinerary Replanning: Automated Gains and Human-Perceived Trade-offs," IEEE ICCE 2027, accepted.
 - Y.-J. Huang and T.-H. Chang, "Design, Implementation, and User Evaluation of an Intelligent Travel Real-Time Itinerary Adjustment System Based on Generative Artificial Intelligence," IEEE ICCE-Taiwan 2026, pp. 887–888. [doi:10.1109/ICCE-Taiwan71481.2026.11652503](https://doi.org/10.1109/ICCE-Taiwan71481.2026.11652503)
 - Supported by the NSTC College Student Research Project 114-2813-C-992-025-H.
-- 創新優等獎 (an innovation award), NTU entrepreneurship competition (臺大創業競賽), 2026.
+- 創新優選獎 (Innovation Excellence Award), NTU entrepreneurship competition (臺大創業競賽), 2026.
 
 ## Status
 
